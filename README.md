@@ -1,49 +1,47 @@
 ### Hi there 👋
 
-<!--
-**jichong-tay/jichong-tay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 # Welcome to My GitHub Profile
 
-👋 Hello, I'm Ji Chong, a Software Engineer who has participated in Foodpanda's PowerUp! SG Traineeship Program. This program, held in collaboration with IMDA under the TechSkills Accelerator (TeSA) initiative Company-Led Training (CLT) and Ngee Ann Polytechnic, is propelling my journey in the dynamic field of technology.
+Hello! I'm Jichong, a data analyst and software engineer based in Singapore. I currently support the Data Science & Advanced Analytics team at Bank of Singapore, where I build data workflows, PoC analytics apps, and automation that improve decision-making and operational efficiency.
 
 ## 🚀 About Me
 
-With a solid foundation in operations, business analytics, and project management, I bring over a decade of diverse experience to the table. My professional journey has equipped me with valuable skills in scoping projects, gathering requirements, and crafting solutions that drive operational efficiency.
+- Data analyst with experience in analytics engineering, automation, and software engineering.
+- Strong background in business analysis and project management.
+- Interested in building reliable data products and streamlining processes with automation.
 
-## 💼 Professional Background
+## 💼 Highlights
 
-- Completed Foodpanda's PowerUp! SG Traineeship Program as a Software Engineer.
-- TechSkills Accelerator (TeSA) initiative Company-Led Training (CLT) in partnership with IMDA and Ngee Ann Polytechnic
-- Extensive background in operations, business analytics, and project management
+- Data Analyst, Data Science & Advanced Analytics at Bank of Singapore (2025 - present)
+- Former Business Analyst/Associate PM at Xtremax
+- Software Engineering traineeship with foodpanda under IMDA TeSA (PowerUp! SG)
 
-## 🛠️ Technical Skills
+## 🧭 Career History
 
-My proficiency extends across a range of tools and technologies, enabling me to deliver impactful results. Here are some key skills:
+- Data Analyst, Data Science & Advanced Analytics at Bank of Singapore (2025 - present)
+- Business Analyst and Associate Project Manager at Xtremax (2024 - 2025)
+- Data Analyst at Tata Consultancy Services (2024)
+- Software Engineer (Traineeship) at foodpanda (2023 - 2024)
+- Business Manager at Zeta Labs (2022 - 2023)
+- Business Analyst and Manager, Operations & Business Analytics at Best Electricity Supply (2015 - 2022)
+- Billing and Settlement Executive / Customer Operations Officer at Geneco Singapore (2013 - 2015)
 
-- **Golang:** Currently expanding my skill set with a focus on Golang development.
-- **SQL:** Proficient in querying databases to extract valuable insights.
-- **Excel:** Advanced proficiency in utilizing Excel for data analysis and visualization.
-- **VBA:** Skilled in automating tasks and enhancing Excel functionality through Visual Basic for Applications.
-- **Power Query:** Adept at transforming and shaping data using Power Query for efficient analysis.
-- **Automation:** Experienced in developing automation solutions to streamline processes.
+## 🛠️ Tech Stack
 
+- **Programming Languages:** Python, Golang, JavaScript, Ruby
+- **Data & Analytics:** Pandas, DuckDB, SQL, dbt, Tableau, Matplotlib
+- **Apps & Workflow:** Streamlit, Prefect, Power Automate, UiPath
+- **Testing:** Pytest
+- **Web & Tools:** React, HTML, CSS, Git, Docker, Figma
+- **Databases & APIs:** PostgreSQL, MySQL, GraphQL, REST, Postman
+- **Microsoft 365:** Excel (VBA, Power Query), Power BI, Outlook, Word, PowerPoint, OneDrive, SharePoint, Teams, Power Apps
+- **Business Analysis & Delivery:** Requirements Gathering (BRD/FRD), User Stories, Use Cases, Process Mapping, Gap Analysis, Data Modeling
+- **Other Tools:** Jira, Trello, Slack, Wireshark
 
 ## 🌐 Connect with Me
 
-Let's connect! Feel free to reach out to me on [LinkedIn](https://www.linkedin.com/in/jichong-tay/) for professional discussions, collaborations, or just to say hello.
+- LinkedIn: [linkedin.com/in/jichong-tay](https://www.linkedin.com/in/jichong-tay/)
+- GitHub: [github.com/jichong-tay](https://github.com/jichong-tay)
+- Website: [jichong-tay.github.io](https://jichong-tay.github.io)
 
-Thank you for visiting my GitHub profile! 🙌
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/jichong-tay/)
+Thanks for visiting! 🙌
